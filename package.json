@@ -1,0 +1,18 @@
+{
+  "name": "agentbuff",
+  "private": true,
+  "license": "MIT",
+  "version": "0.1.0",
+  "description": "AgentBuff: prompt enhancement core and platform adapters",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "pnpm --filter @agentbuff/core build && node build-dsh.mjs",
+    "verify:dsh": "node --test test/*.test.mjs",
+    "release:split": "node scripts/make-releases.mjs",
+    "typecheck": "pnpm --filter @agentbuff/core typecheck",
+    "test": "pnpm --filter @agentbuff/core test"
+  }
+}
